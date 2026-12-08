@@ -1,0 +1,20 @@
+name: CropReplant
+version: '${version}'
+main: io.github.hsdhdxhhx.cropreplant.CropReplantPlugin
+api-version: '1.21'
+description: Right-click mature crops to harvest and automatically replant them.
+author: hsdhdxhhx
+
+commands:
+  cropreplant:
+    description: Manage CropReplant settings.
+    usage: /cropreplant <toggle|reload>
+    aliases: [cr]
+
+permissions:
+  cropreplant.use:
+    description: Allows right-clicking mature crops to harvest and replant, and toggling personal replant state.
+    default: true
+  cropreplant.admin:
+    description: Allows reloading the CropReplant configuration.
+    default: op

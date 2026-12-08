@@ -1,0 +1,5 @@
+# CropReplant configuration
+require-hoe: false
+auto-pickup: false
+play-sound: true
+disabled-worlds: []
